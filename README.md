@@ -1,13 +1,12 @@
 
 <h1 align="center">
-👋 Yo, I’m remzzz! (or otherwise known as Lukas!) :)
+👋 Yo, I’m remzzz! (or otherwise known as msvcp100.dll!) :)
 </h1>
 
-# - 💻 [My Website (Portfolio)](https://lukas-codes.pages.dev) -
-# -  🙃 [My Other Website](https://iamremz.xyz/) -
+# - 💻 [My Website (Portfolio)](https://iamremz.xyz) -
 - 👀 I’m interested in biking, coding, web development, programming and ethical hacking.
 
-- 🌱 I’m currently learning getting better at c++ and the windows api...
+- 🌱 I’m currently learning c++ and the windows api...
 
 - 💻 I'm pretty much always online, except from when I'm away at school, or out with family or friends :)
 
